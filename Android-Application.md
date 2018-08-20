@@ -1,10 +1,9 @@
-# Android Application
-## How To Connect
+# How To Connect
 * Upon first start up you will be prompted to enter a username and email. The username will be how the therapist will identify the patient and the email is for the therapist to receive therapist updates
 * Then select the 'Connect to HERO' button
 * Click scan and wait until your phone as found and connected to the HERO robot (make sure the HERO robot is turned on while scanning). You will be then taken back to the main screen
 
-## Voice Control
+# Voice Control
 Voice control currently has three modes you can put the HERO robot into
 1. Open - Motor extends and causes the hand to be opened
 2. Close - Motor retracts and causes the hand to be closed
