@@ -1,0 +1,1 @@
+Automatically using the Firebase functions, a url request is made by CRON that iterates through the database and constructs a HTML document with a recap on the patient data which is then sent to the appropriate therapist
