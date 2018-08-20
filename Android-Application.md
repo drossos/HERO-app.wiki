@@ -9,3 +9,7 @@ Voice control currently has three modes you can put the HERO robot into
 2. Close - Motor retracts and causes the hand to be closed
 3. Relax - Halfway between open and close to allow for the hand to be put in comfortable position for taking off and putting on the glove<br>
 <br>Within the code there is the class VoiceControlNoWords that when implemented allows for a voice command setting with only Open and Close that will toggle on response to sound. This mode is designed for non-verbal patients which would not be able to utilize the regular Voice Control
+<br><br>
+
+# Grasp Control
+By going to the Daily tab (second from the left) you are able to change the limits of the extension and contraction of the HERO robot. By clicking on 'Extend' then pushing the up arrow will decrease the distance the the motor extends and cause the hand to not open as far. The same effect happens, but for decreasing the grasp, when you select 'Contract' <br>
