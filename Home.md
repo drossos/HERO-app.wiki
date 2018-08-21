@@ -7,5 +7,5 @@ The android application is designed for both new control schemes and to collect 
 ## [[Email Reports|Email Reports]]
 Therapist will receive an email report periodically with the collected data of the patient's user data. The therapist will then be able to provide feedback directly from the message to display to the user
 
-## Website
+## [[Website|Website]]
 Similar to the email reports but with more data and analytics available for therapist's to view (potentially patients as well). 
