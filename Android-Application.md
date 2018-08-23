@@ -1,7 +1,13 @@
 # How To Connect
 * Upon first start up you will be prompted to enter a username and email. The username will be how the therapist will identify the patient and the email is for the therapist to receive therapist updates
 * Then select the 'Connect to HERO' button
-* Click scan and wait until your phone as found and connected to the HERO robot (make sure the HERO robot is turned on while scanning). You will be then taken back to the main screen
+* Click scan and wait until your phone as found and connected to the HERO robot (make sure the HERO robot is turned on while scanning). You will be then taken back to the main screen.
+<br>
+The app will auto connect with the Bluetooth Low Energy peripheral that advertises the name being "LegoHERO" (because of robot at the time). To change this or make sure connects to the robot both the arduino code must have 
+<code>BLE.setLocalName("LegoHERO")</code>
+and within the android code you must have 
+<code>public static final String HERO_NAME = name;</code>
+to initialize the code with what the app is searching for
 
 # Voice Control
 Voice control currently has three modes you can put the HERO robot into
